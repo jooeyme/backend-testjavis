@@ -1,0 +1,26 @@
+node_modules
+dist/
+build/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Keep environment variables out of version control
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Prisma
+/generated/prisma
+/prisma/*.db
+/prisma/*.db-journal
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+coverage/
